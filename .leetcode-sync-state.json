@@ -1,5 +1,5 @@
 {
-  "last_synced": "2025-07-10 05:00 UTC",
+  "last_synced": "2025-07-10 05:11 UTC",
   "problems": {
     "integer-to-english-words": {
       "difficulty": "Hard",
@@ -16,6 +16,22 @@
         }
       },
       "title": "Integer to English Words"
+    },
+    "make-array-zero-by-subtracting-equal-amounts": {
+      "difficulty": "Easy",
+      "dir": "easy/2357-make-array-zero-by-subtracting-equal-amounts",
+      "id": "2357",
+      "latest_date": "2025-07-10",
+      "latest_memory": "12.4 MB",
+      "latest_runtime": "0 ms",
+      "solutions": {
+        "python": {
+          "file": "make-array-zero-by-subtracting-equal-amounts.py",
+          "lang_name": "Python",
+          "submission_id": 1692735867
+        }
+      },
+      "title": "Make Array Zero by Subtracting Equal Amounts"
     },
     "maximum-profit-in-job-scheduling": {
       "difficulty": "Hard",
@@ -52,6 +68,7 @@
   },
   "submissions": {
     "integer-to-english-words:python": 1692724878,
+    "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "search-suggestions-system:python3": 1692581269
   }
