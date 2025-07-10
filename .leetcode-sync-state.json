@@ -1,5 +1,5 @@
 {
-  "last_synced": "2025-07-10 05:11 UTC",
+  "last_synced": "2025-07-10 05:53 UTC",
   "problems": {
     "integer-to-english-words": {
       "difficulty": "Hard",
@@ -64,12 +64,29 @@
         }
       },
       "title": "Search Suggestions System"
+    },
+    "trapping-rain-water": {
+      "difficulty": "Hard",
+      "dir": "hard/0042-trapping-rain-water",
+      "id": "42",
+      "latest_date": "2025-07-10",
+      "latest_memory": "21.1 MB",
+      "latest_runtime": "3 ms",
+      "solutions": {
+        "python": {
+          "file": "trapping-rain-water.py",
+          "lang_name": "Python",
+          "submission_id": 1692776986
+        }
+      },
+      "title": "Trapping Rain Water"
     }
   },
   "submissions": {
     "integer-to-english-words:python": 1692724878,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
-    "search-suggestions-system:python3": 1692581269
+    "search-suggestions-system:python3": 1692581269,
+    "trapping-rain-water:python": 1692776986
   }
 }
