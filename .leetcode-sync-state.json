@@ -1,6 +1,22 @@
 {
-  "last_synced": "2025-07-13 13:14 UTC",
+  "last_synced": "2025-07-13 13:40 UTC",
   "problems": {
+    "daily-temperatures": {
+      "difficulty": "Medium",
+      "dir": "medium/0739-daily-temperatures",
+      "id": "739",
+      "latest_date": "2025-07-13",
+      "latest_memory": "26.3 MB",
+      "latest_runtime": "179 ms",
+      "solutions": {
+        "python": {
+          "file": "daily-temperatures.py",
+          "lang_name": "Python",
+          "submission_id": 1696423076
+        }
+      },
+      "title": "Daily Temperatures"
+    },
     "generate-parentheses": {
       "difficulty": "Medium",
       "dir": "medium/0022-generate-parentheses",
@@ -99,6 +115,7 @@
     }
   },
   "submissions": {
+    "daily-temperatures:python": 1696423076,
     "generate-parentheses:python": 1696399777,
     "integer-to-english-words:python": 1692724878,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
