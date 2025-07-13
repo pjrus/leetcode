@@ -1,6 +1,22 @@
 {
-  "last_synced": "2025-07-10 05:53 UTC",
+  "last_synced": "2025-07-13 13:14 UTC",
   "problems": {
+    "generate-parentheses": {
+      "difficulty": "Medium",
+      "dir": "medium/0022-generate-parentheses",
+      "id": "22",
+      "latest_date": "2025-07-13",
+      "latest_memory": "12.7 MB",
+      "latest_runtime": "4 ms",
+      "solutions": {
+        "python": {
+          "file": "generate-parentheses.py",
+          "lang_name": "Python",
+          "submission_id": 1696399777
+        }
+      },
+      "title": "Generate Parentheses"
+    },
     "integer-to-english-words": {
       "difficulty": "Hard",
       "dir": "hard/0273-integer-to-english-words",
@@ -83,6 +99,7 @@
     }
   },
   "submissions": {
+    "generate-parentheses:python": 1696399777,
     "integer-to-english-words:python": 1692724878,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
