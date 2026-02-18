@@ -1,6 +1,22 @@
 {
-  "last_synced": "2026-02-18 06:13 UTC",
+  "last_synced": "2026-02-18 06:21 UTC",
   "problems": {
+    "contains-duplicate": {
+      "difficulty": "Easy",
+      "dir": "easy/0217-contains-duplicate",
+      "id": "217",
+      "latest_date": "2026-02-18",
+      "latest_memory": "32.3 MB",
+      "latest_runtime": "14 ms",
+      "solutions": {
+        "python3": {
+          "file": "contains-duplicate.py",
+          "lang_name": "Python3",
+          "submission_id": 1922937547
+        }
+      },
+      "title": "Contains Duplicate"
+    },
     "daily-temperatures": {
       "difficulty": "Medium",
       "dir": "medium/0739-daily-temperatures",
@@ -131,6 +147,7 @@
     }
   },
   "submissions": {
+    "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
     "generate-parentheses:python": 1696399777,
     "integer-to-english-words:python": 1692724878,
