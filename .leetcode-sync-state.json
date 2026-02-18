@@ -1,5 +1,5 @@
 {
-  "last_synced": "2025-07-13 13:40 UTC",
+  "last_synced": "2026-02-18 06:13 UTC",
   "problems": {
     "daily-temperatures": {
       "difficulty": "Medium",
@@ -81,6 +81,22 @@
       },
       "title": "Maximum Profit in Job Scheduling"
     },
+    "maximum-subarray": {
+      "difficulty": "Medium",
+      "dir": "medium/0053-maximum-subarray",
+      "id": "53",
+      "latest_date": "2026-02-18",
+      "latest_memory": "21.4 MB",
+      "latest_runtime": "95 ms",
+      "solutions": {
+        "python": {
+          "file": "maximum-subarray.py",
+          "lang_name": "Python",
+          "submission_id": 1922927857
+        }
+      },
+      "title": "Maximum Subarray"
+    },
     "search-suggestions-system": {
       "difficulty": "Medium",
       "dir": "medium/1268-search-suggestions-system",
@@ -120,6 +136,7 @@
     "integer-to-english-words:python": 1692724878,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
+    "maximum-subarray:python": 1922927857,
     "search-suggestions-system:python3": 1692581269,
     "trapping-rain-water:python": 1692776986
   }
