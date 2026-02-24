@@ -1,6 +1,22 @@
 {
-  "last_synced": "2026-02-18 06:21 UTC",
+  "last_synced": "2026-02-24 15:07 UTC",
   "problems": {
+    "best-time-to-buy-and-sell-stock": {
+      "difficulty": "Easy",
+      "dir": "easy/0121-best-time-to-buy-and-sell-stock",
+      "id": "121",
+      "latest_date": "2026-02-24",
+      "latest_memory": "28.6 MB",
+      "latest_runtime": "47 ms",
+      "solutions": {
+        "python3": {
+          "file": "best-time-to-buy-and-sell-stock.py",
+          "lang_name": "Python3",
+          "submission_id": 1929772018
+        }
+      },
+      "title": "Best Time to Buy and Sell Stock"
+    },
     "contains-duplicate": {
       "difficulty": "Easy",
       "dir": "easy/0217-contains-duplicate",
@@ -147,6 +163,7 @@
     }
   },
   "submissions": {
+    "best-time-to-buy-and-sell-stock:python3": 1929772018,
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
     "generate-parentheses:python": 1696399777,
