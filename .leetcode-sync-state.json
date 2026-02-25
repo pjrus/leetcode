@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-02-24 15:07 UTC",
+  "last_synced": "2026-02-25 15:22 UTC",
   "problems": {
     "best-time-to-buy-and-sell-stock": {
       "difficulty": "Easy",
@@ -149,7 +149,7 @@
       "difficulty": "Hard",
       "dir": "hard/0042-trapping-rain-water",
       "id": "42",
-      "latest_date": "2025-07-10",
+      "latest_date": "2026-02-25",
       "latest_memory": "21.1 MB",
       "latest_runtime": "3 ms",
       "solutions": {
@@ -157,6 +157,11 @@
           "file": "trapping-rain-water.py",
           "lang_name": "Python",
           "submission_id": 1692776986
+        },
+        "python3": {
+          "file": "trapping-rain-water.py",
+          "lang_name": "Python3",
+          "submission_id": 1930906078
         }
       },
       "title": "Trapping Rain Water"
@@ -172,6 +177,7 @@
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,
     "search-suggestions-system:python3": 1692581269,
-    "trapping-rain-water:python": 1692776986
+    "trapping-rain-water:python": 1692776986,
+    "trapping-rain-water:python3": 1930906078
   }
 }

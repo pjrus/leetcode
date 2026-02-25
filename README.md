@@ -3,12 +3,12 @@
 Private archive synced automatically by `leetcode_sync.py`.
 
 **Total:** 10 | **Easy:** 3 | **Medium:** 4 | **Hard:** 3  
-**Last synced:** 2026-02-24 15:07 UTC
+**Last synced:** 2026-02-25 15:22 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
-| 42 | [Trapping Rain Water](hard/0042-trapping-rain-water/README.md) | Hard | [Python](hard/0042-trapping-rain-water/trapping-rain-water.py) | 3 ms | 21.1 MB | 2025-07-10 |
+| 42 | [Trapping Rain Water](hard/0042-trapping-rain-water/README.md) | Hard | [Python](hard/0042-trapping-rain-water/trapping-rain-water.py), [Python3](hard/0042-trapping-rain-water/trapping-rain-water.py) | 3 ms | 21.1 MB | 2026-02-25 |
 | 53 | [Maximum Subarray](medium/0053-maximum-subarray/README.md) | Medium | [Python](medium/0053-maximum-subarray/maximum-subarray.py) | 95 ms | 21.4 MB | 2026-02-18 |
 | 121 | [Best Time to Buy and Sell Stock](easy/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | [Python3](easy/0121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) | 47 ms | 28.6 MB | 2026-02-24 |
 | 217 | [Contains Duplicate](easy/0217-contains-duplicate/README.md) | Easy | [Python3](easy/0217-contains-duplicate/contains-duplicate.py) | 14 ms | 32.3 MB | 2026-02-18 |
