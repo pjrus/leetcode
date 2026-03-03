@@ -1,6 +1,22 @@
 {
-  "last_synced": "2026-03-03 17:13 UTC",
+  "last_synced": "2026-03-03 17:17 UTC",
   "problems": {
+    "3sum": {
+      "difficulty": "Medium",
+      "dir": "medium/0015-3sum",
+      "id": "15",
+      "latest_date": "2026-03-03",
+      "latest_memory": "24.3 MB",
+      "latest_runtime": "662 ms",
+      "solutions": {
+        "python3": {
+          "file": "3sum.py",
+          "lang_name": "Python3",
+          "submission_id": 1936961756
+        }
+      },
+      "title": "3Sum"
+    },
     "best-time-to-buy-and-sell-stock": {
       "difficulty": "Easy",
       "dir": "easy/0121-best-time-to-buy-and-sell-stock",
@@ -184,6 +200,7 @@
     }
   },
   "submissions": {
+    "3sum:python3": 1936961756,
     "best-time-to-buy-and-sell-stock:python3": 1929772018,
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
