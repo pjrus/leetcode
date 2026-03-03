@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-02-25 15:22 UTC",
+  "last_synced": "2026-03-03 17:13 UTC",
   "problems": {
     "best-time-to-buy-and-sell-stock": {
       "difficulty": "Easy",
@@ -165,6 +165,22 @@
         }
       },
       "title": "Trapping Rain Water"
+    },
+    "two-sum": {
+      "difficulty": "Easy",
+      "dir": "easy/0001-two-sum",
+      "id": "1",
+      "latest_date": "2026-03-03",
+      "latest_memory": "20.5 MB",
+      "latest_runtime": "1 ms",
+      "solutions": {
+        "python3": {
+          "file": "two-sum.py",
+          "lang_name": "Python3",
+          "submission_id": 1936956353
+        }
+      },
+      "title": "Two Sum"
     }
   },
   "submissions": {
@@ -178,6 +194,7 @@
     "maximum-subarray:python": 1922927857,
     "search-suggestions-system:python3": 1692581269,
     "trapping-rain-water:python": 1692776986,
-    "trapping-rain-water:python3": 1930906078
+    "trapping-rain-water:python3": 1930906078,
+    "two-sum:python3": 1936956353
   }
 }
