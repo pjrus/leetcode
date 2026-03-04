@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-03-03 17:17 UTC",
+  "last_synced": "2026-03-04 05:11 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -32,6 +32,22 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock"
+    },
+    "container-with-most-water": {
+      "difficulty": "Medium",
+      "dir": "medium/0011-container-with-most-water",
+      "id": "11",
+      "latest_date": "2026-03-04",
+      "latest_memory": "29.5 MB",
+      "latest_runtime": "57 ms",
+      "solutions": {
+        "python3": {
+          "file": "container-with-most-water.py",
+          "lang_name": "Python3",
+          "submission_id": 1937362511
+        }
+      },
+      "title": "Container With Most Water"
     },
     "contains-duplicate": {
       "difficulty": "Easy",
@@ -202,6 +218,7 @@
   "submissions": {
     "3sum:python3": 1936961756,
     "best-time-to-buy-and-sell-stock:python3": 1929772018,
+    "container-with-most-water:python3": 1937362511,
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
     "generate-parentheses:python": 1696399777,
