@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-03-04 05:11 UTC",
+  "last_synced": "2026-03-08 00:56 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -161,6 +161,22 @@
       },
       "title": "Maximum Subarray"
     },
+    "merge-intervals": {
+      "difficulty": "Medium",
+      "dir": "medium/0056-merge-intervals",
+      "id": "56",
+      "latest_date": "2026-03-08",
+      "latest_memory": "23.9 MB",
+      "latest_runtime": "7 ms",
+      "solutions": {
+        "python3": {
+          "file": "merge-intervals.py",
+          "lang_name": "Python3",
+          "submission_id": 1941271080
+        }
+      },
+      "title": "Merge Intervals"
+    },
     "search-suggestions-system": {
       "difficulty": "Medium",
       "dir": "medium/1268-search-suggestions-system",
@@ -226,6 +242,7 @@
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,
+    "merge-intervals:python3": 1941271080,
     "search-suggestions-system:python3": 1692581269,
     "trapping-rain-water:python": 1692776986,
     "trapping-rain-water:python3": 1930906078,
