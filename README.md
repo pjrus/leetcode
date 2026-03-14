@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 17 | **Easy:** 5 | **Medium:** 9 | **Hard:** 3  
-**Last synced:** 2026-03-14 01:28 UTC
+**Total:** 18 | **Easy:** 6 | **Medium:** 9 | **Hard:** 3  
+**Last synced:** 2026-03-14 01:36 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 125 | [Valid Palindrome](easy/0125-valid-palindrome/README.md) | Easy | [Python3](easy/0125-valid-palindrome/valid-palindrome.py) | 3 ms | 19.8 MB | 2026-03-14 |
 | 179 | [Largest Number](medium/0179-largest-number/README.md) | Medium | [Python3](medium/0179-largest-number/largest-number.py) | 0 ms | 19.3 MB | 2026-03-09 |
 | 217 | [Contains Duplicate](easy/0217-contains-duplicate/README.md) | Easy | [Python3](easy/0217-contains-duplicate/contains-duplicate.py) | 14 ms | 32.3 MB | 2026-02-18 |
+| 242 | [Valid Anagram](easy/0242-valid-anagram/README.md) | Easy | [Python3](easy/0242-valid-anagram/valid-anagram.py) | 15 ms | 19.4 MB | 2026-03-14 |
 | 273 | [Integer to English Words](hard/0273-integer-to-english-words/README.md) | Hard | [Python](hard/0273-integer-to-english-words/integer-to-english-words.py) | 0 ms | 12.5 MB | 2025-07-10 |
 | 739 | [Daily Temperatures](medium/0739-daily-temperatures/README.md) | Medium | [Python](medium/0739-daily-temperatures/daily-temperatures.py) | 179 ms | 26.3 MB | 2025-07-13 |
 | 974 | [Subarray Sums Divisible by K](medium/0974-subarray-sums-divisible-by-k/README.md) | Medium | [Python3](medium/0974-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.py) | 31 ms | 23.4 MB | 2026-03-14 |
