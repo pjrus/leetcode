@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 15 | **Easy:** 4 | **Medium:** 8 | **Hard:** 3  
-**Last synced:** 2026-03-09 10:09 UTC
+**Total:** 16 | **Easy:** 4 | **Medium:** 9 | **Hard:** 3  
+**Last synced:** 2026-03-14 01:22 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 217 | [Contains Duplicate](easy/0217-contains-duplicate/README.md) | Easy | [Python3](easy/0217-contains-duplicate/contains-duplicate.py) | 14 ms | 32.3 MB | 2026-02-18 |
 | 273 | [Integer to English Words](hard/0273-integer-to-english-words/README.md) | Hard | [Python](hard/0273-integer-to-english-words/integer-to-english-words.py) | 0 ms | 12.5 MB | 2025-07-10 |
 | 739 | [Daily Temperatures](medium/0739-daily-temperatures/README.md) | Medium | [Python](medium/0739-daily-temperatures/daily-temperatures.py) | 179 ms | 26.3 MB | 2025-07-13 |
+| 974 | [Subarray Sums Divisible by K](medium/0974-subarray-sums-divisible-by-k/README.md) | Medium | [Python3](medium/0974-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.py) | 31 ms | 23.4 MB | 2026-03-14 |
 | 1235 | [Maximum Profit in Job Scheduling](hard/1235-maximum-profit-in-job-scheduling/README.md) | Hard | [Python](hard/1235-maximum-profit-in-job-scheduling/maximum-profit-in-job-scheduling.py) | 151 ms | 25.9 MB | 2025-07-10 |
 | 1268 | [Search Suggestions System](medium/1268-search-suggestions-system/README.md) | Medium | [Python3](medium/1268-search-suggestions-system/search-suggestions-system.py) | 200 ms | 20.6 MB | 2025-07-10 |
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](easy/2357-make-array-zero-by-subtracting-equal-amounts/README.md) | Easy | [Python](easy/2357-make-array-zero-by-subtracting-equal-amounts/make-array-zero-by-subtracting-equal-amounts.py) | 0 ms | 12.4 MB | 2025-07-10 |

@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-03-09 10:09 UTC",
+  "last_synced": "2026-03-14 01:22 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -209,6 +209,22 @@
       },
       "title": "Search Suggestions System"
     },
+    "subarray-sums-divisible-by-k": {
+      "difficulty": "Medium",
+      "dir": "medium/0974-subarray-sums-divisible-by-k",
+      "id": "974",
+      "latest_date": "2026-03-14",
+      "latest_memory": "23.4 MB",
+      "latest_runtime": "31 ms",
+      "solutions": {
+        "python3": {
+          "file": "subarray-sums-divisible-by-k.py",
+          "lang_name": "Python3",
+          "submission_id": 1947474969
+        }
+      },
+      "title": "Subarray Sums Divisible by K"
+    },
     "trapping-rain-water": {
       "difficulty": "Hard",
       "dir": "hard/0042-trapping-rain-water",
@@ -261,6 +277,7 @@
     "maximum-subarray:python": 1922927857,
     "merge-intervals:python3": 1941271080,
     "search-suggestions-system:python3": 1692581269,
+    "subarray-sums-divisible-by-k:python3": 1947474969,
     "trapping-rain-water:python": 1692776986,
     "trapping-rain-water:python3": 1930906078,
     "two-sum:python3": 1936956353
