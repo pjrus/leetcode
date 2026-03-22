@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-03-22 00:24 UTC",
+  "last_synced": "2026-03-22 00:36 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -96,6 +96,22 @@
         }
       },
       "title": "Generate Parentheses"
+    },
+    "group-anagrams": {
+      "difficulty": "Medium",
+      "dir": "medium/0049-group-anagrams",
+      "id": "49",
+      "latest_date": "2026-03-22",
+      "latest_memory": "23.9 MB",
+      "latest_runtime": "14 ms",
+      "solutions": {
+        "python3": {
+          "file": "group-anagrams.py",
+          "lang_name": "Python3",
+          "submission_id": 1955185594
+        }
+      },
+      "title": "Group Anagrams"
     },
     "integer-to-english-words": {
       "difficulty": "Hard",
@@ -350,6 +366,7 @@
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
     "generate-parentheses:python": 1696399777,
+    "group-anagrams:python3": 1955185594,
     "integer-to-english-words:python": 1692724878,
     "largest-number:python3": 1942732721,
     "longest-common-prefix:python3": 1952567342,

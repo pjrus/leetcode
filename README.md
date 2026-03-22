@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 21 | **Easy:** 8 | **Medium:** 10 | **Hard:** 3  
-**Last synced:** 2026-03-22 00:24 UTC
+**Total:** 22 | **Easy:** 8 | **Medium:** 11 | **Hard:** 3  
+**Last synced:** 2026-03-22 00:36 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 20 | [Valid Parentheses](easy/0020-valid-parentheses/README.md) | Easy | [Python3](easy/0020-valid-parentheses/valid-parentheses.py) | 0 ms | 19.3 MB | 2026-03-14 |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
 | 42 | [Trapping Rain Water](hard/0042-trapping-rain-water/README.md) | Hard | [Python](hard/0042-trapping-rain-water/trapping-rain-water.py), [Python3](hard/0042-trapping-rain-water/trapping-rain-water.py) | 3 ms | 21.1 MB | 2026-02-25 |
+| 49 | [Group Anagrams](medium/0049-group-anagrams/README.md) | Medium | [Python3](medium/0049-group-anagrams/group-anagrams.py) | 14 ms | 23.9 MB | 2026-03-22 |
 | 53 | [Maximum Subarray](medium/0053-maximum-subarray/README.md) | Medium | [Python](medium/0053-maximum-subarray/maximum-subarray.py) | 95 ms | 21.4 MB | 2026-02-18 |
 | 56 | [Merge Intervals](medium/0056-merge-intervals/README.md) | Medium | [Python3](medium/0056-merge-intervals/merge-intervals.py) | 7 ms | 23.9 MB | 2026-03-08 |
 | 121 | [Best Time to Buy and Sell Stock](easy/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | [Python3](easy/0121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) | 47 ms | 28.6 MB | 2026-02-24 |
