@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-03-19 00:29 UTC",
+  "last_synced": "2026-03-22 00:24 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -144,6 +144,22 @@
         }
       },
       "title": "Longest Common Prefix"
+    },
+    "longest-repeating-character-replacement": {
+      "difficulty": "Medium",
+      "dir": "medium/0424-longest-repeating-character-replacement",
+      "id": "424",
+      "latest_date": "2026-03-22",
+      "latest_memory": "19.6 MB",
+      "latest_runtime": "199 ms",
+      "solutions": {
+        "python3": {
+          "file": "longest-repeating-character-replacement.py",
+          "lang_name": "Python3",
+          "submission_id": 1955182340
+        }
+      },
+      "title": "Longest Repeating Character Replacement"
     },
     "make-array-zero-by-subtracting-equal-amounts": {
       "difficulty": "Easy",
@@ -337,6 +353,7 @@
     "integer-to-english-words:python": 1692724878,
     "largest-number:python3": 1942732721,
     "longest-common-prefix:python3": 1952567342,
+    "longest-repeating-character-replacement:python3": 1955182340,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,

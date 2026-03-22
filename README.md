@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 20 | **Easy:** 8 | **Medium:** 9 | **Hard:** 3  
-**Last synced:** 2026-03-19 00:29 UTC
+**Total:** 21 | **Easy:** 8 | **Medium:** 10 | **Hard:** 3  
+**Last synced:** 2026-03-22 00:24 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22,6 +22,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 217 | [Contains Duplicate](easy/0217-contains-duplicate/README.md) | Easy | [Python3](easy/0217-contains-duplicate/contains-duplicate.py) | 14 ms | 32.3 MB | 2026-02-18 |
 | 242 | [Valid Anagram](easy/0242-valid-anagram/README.md) | Easy | [Python3](easy/0242-valid-anagram/valid-anagram.py) | 15 ms | 19.4 MB | 2026-03-14 |
 | 273 | [Integer to English Words](hard/0273-integer-to-english-words/README.md) | Hard | [Python](hard/0273-integer-to-english-words/integer-to-english-words.py) | 0 ms | 12.5 MB | 2025-07-10 |
+| 424 | [Longest Repeating Character Replacement](medium/0424-longest-repeating-character-replacement/README.md) | Medium | [Python3](medium/0424-longest-repeating-character-replacement/longest-repeating-character-replacement.py) | 199 ms | 19.6 MB | 2026-03-22 |
 | 739 | [Daily Temperatures](medium/0739-daily-temperatures/README.md) | Medium | [Python](medium/0739-daily-temperatures/daily-temperatures.py) | 179 ms | 26.3 MB | 2025-07-13 |
 | 974 | [Subarray Sums Divisible by K](medium/0974-subarray-sums-divisible-by-k/README.md) | Medium | [Python3](medium/0974-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.py) | 31 ms | 23.4 MB | 2026-03-14 |
 | 1235 | [Maximum Profit in Job Scheduling](hard/1235-maximum-profit-in-job-scheduling/README.md) | Hard | [Python](hard/1235-maximum-profit-in-job-scheduling/maximum-profit-in-job-scheduling.py) | 151 ms | 25.9 MB | 2025-07-10 |
