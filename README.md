@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 22 | **Easy:** 8 | **Medium:** 11 | **Hard:** 3  
-**Last synced:** 2026-03-22 00:36 UTC
+**Total:** 23 | **Easy:** 8 | **Medium:** 12 | **Hard:** 3  
+**Last synced:** 2026-04-18 04:06 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 15 | [3Sum](medium/0015-3sum/README.md) | Medium | [Python3](medium/0015-3sum/3sum.py) | 662 ms | 24.3 MB | 2026-03-03 |
 | 20 | [Valid Parentheses](easy/0020-valid-parentheses/README.md) | Easy | [Python3](easy/0020-valid-parentheses/valid-parentheses.py) | 0 ms | 19.3 MB | 2026-03-14 |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
+| 36 | [Valid Sudoku](medium/0036-valid-sudoku/README.md) | Medium | [Python3](medium/0036-valid-sudoku/valid-sudoku.py) | 11 ms | 19.5 MB | 2026-04-18 |
 | 42 | [Trapping Rain Water](hard/0042-trapping-rain-water/README.md) | Hard | [Python](hard/0042-trapping-rain-water/trapping-rain-water.py), [Python3](hard/0042-trapping-rain-water/trapping-rain-water.py) | 3 ms | 21.1 MB | 2026-02-25 |
 | 49 | [Group Anagrams](medium/0049-group-anagrams/README.md) | Medium | [Python3](medium/0049-group-anagrams/group-anagrams.py) | 14 ms | 23.9 MB | 2026-03-22 |
 | 53 | [Maximum Subarray](medium/0053-maximum-subarray/README.md) | Medium | [Python](medium/0053-maximum-subarray/maximum-subarray.py) | 95 ms | 21.4 MB | 2026-02-18 |
