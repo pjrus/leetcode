@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 23 | **Easy:** 8 | **Medium:** 12 | **Hard:** 3  
-**Last synced:** 2026-04-18 04:06 UTC
+**Total:** 24 | **Easy:** 8 | **Medium:** 13 | **Hard:** 3  
+**Last synced:** 2026-05-05 14:36 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 11 | [Container With Most Water](medium/0011-container-with-most-water/README.md) | Medium | [Python3](medium/0011-container-with-most-water/container-with-most-water.py) | 57 ms | 29.5 MB | 2026-03-04 |
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
 | 15 | [3Sum](medium/0015-3sum/README.md) | Medium | [Python3](medium/0015-3sum/3sum.py) | 662 ms | 24.3 MB | 2026-03-03 |
+| 16 | [3Sum Closest](medium/0016-3sum-closest/README.md) | Medium | [Python3](medium/0016-3sum-closest/3sum-closest.py) | 390 ms | 19.2 MB | 2026-05-05 |
 | 20 | [Valid Parentheses](easy/0020-valid-parentheses/README.md) | Easy | [Python3](easy/0020-valid-parentheses/valid-parentheses.py) | 0 ms | 19.3 MB | 2026-03-14 |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
 | 36 | [Valid Sudoku](medium/0036-valid-sudoku/README.md) | Medium | [Python3](medium/0036-valid-sudoku/valid-sudoku.py) | 11 ms | 19.5 MB | 2026-04-18 |
