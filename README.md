@@ -2,13 +2,14 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 25 | **Easy:** 8 | **Medium:** 14 | **Hard:** 3  
-**Last synced:** 2026-05-05 14:52 UTC
+**Total:** 26 | **Easy:** 8 | **Medium:** 15 | **Hard:** 3  
+**Last synced:** 2026-05-07 03:01 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](easy/0001-two-sum/README.md) | Easy | [Python3](easy/0001-two-sum/two-sum.py) | 1 ms | 20.5 MB | 2026-03-03 |
 | 2 | [Add Two Numbers](medium/0002-add-two-numbers/README.md) | Medium | [Python3](medium/0002-add-two-numbers/add-two-numbers.py) | 13 ms | 19.2 MB | 2026-05-05 |
+| 6 | [Zigzag Conversion](medium/0006-zigzag-conversion/README.md) | Medium | [Python3](medium/0006-zigzag-conversion/zigzag-conversion.py) | 11 ms | 19.4 MB | 2026-05-07 |
 | 11 | [Container With Most Water](medium/0011-container-with-most-water/README.md) | Medium | [Python3](medium/0011-container-with-most-water/container-with-most-water.py) | 57 ms | 29.5 MB | 2026-03-04 |
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
 | 15 | [3Sum](medium/0015-3sum/README.md) | Medium | [Python3](medium/0015-3sum/3sum.py) | 662 ms | 24.3 MB | 2026-03-03 |
