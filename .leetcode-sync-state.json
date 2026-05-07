@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-07 06:33 UTC",
+  "last_synced": "2026-05-07 08:35 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -208,6 +208,22 @@
         }
       },
       "title": "Longest Repeating Character Replacement"
+    },
+    "longest-substring-without-repeating-characters": {
+      "difficulty": "Medium",
+      "dir": "medium/0003-longest-substring-without-repeating-characters",
+      "id": "3",
+      "latest_date": "2026-05-07",
+      "latest_memory": "19.2 MB",
+      "latest_runtime": "11 ms",
+      "solutions": {
+        "python3": {
+          "file": "longest-substring-without-repeating-characters.py",
+          "lang_name": "Python3",
+          "submission_id": 1997219960
+        }
+      },
+      "title": "Longest Substring Without Repeating Characters"
     },
     "make-array-zero-by-subtracting-equal-amounts": {
       "difficulty": "Easy",
@@ -453,6 +469,7 @@
     "largest-number:python3": 1942732721,
     "longest-common-prefix:python3": 1952567342,
     "longest-repeating-character-replacement:python3": 1955182340,
+    "longest-substring-without-repeating-characters:python3": 1997219960,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,

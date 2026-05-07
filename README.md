@@ -2,13 +2,14 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 27 | **Easy:** 8 | **Medium:** 16 | **Hard:** 3  
-**Last synced:** 2026-05-07 06:33 UTC
+**Total:** 28 | **Easy:** 8 | **Medium:** 17 | **Hard:** 3  
+**Last synced:** 2026-05-07 08:35 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](easy/0001-two-sum/README.md) | Easy | [Python3](easy/0001-two-sum/two-sum.py) | 1 ms | 20.5 MB | 2026-03-03 |
 | 2 | [Add Two Numbers](medium/0002-add-two-numbers/README.md) | Medium | [Python3](medium/0002-add-two-numbers/add-two-numbers.py) | 13 ms | 19.2 MB | 2026-05-05 |
+| 3 | [Longest Substring Without Repeating Characters](medium/0003-longest-substring-without-repeating-characters/README.md) | Medium | [Python3](medium/0003-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.py) | 11 ms | 19.2 MB | 2026-05-07 |
 | 6 | [Zigzag Conversion](medium/0006-zigzag-conversion/README.md) | Medium | [Python3](medium/0006-zigzag-conversion/zigzag-conversion.py) | 11 ms | 19.4 MB | 2026-05-07 |
 | 11 | [Container With Most Water](medium/0011-container-with-most-water/README.md) | Medium | [Python3](medium/0011-container-with-most-water/container-with-most-water.py) | 57 ms | 29.5 MB | 2026-03-04 |
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
