@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-07 09:24 UTC",
+  "last_synced": "2026-05-08 00:20 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -192,6 +192,22 @@
         }
       },
       "title": "Longest Common Prefix"
+    },
+    "longest-palindromic-substring": {
+      "difficulty": "Medium",
+      "dir": "medium/0005-longest-palindromic-substring",
+      "id": "5",
+      "latest_date": "2026-05-08",
+      "latest_memory": "27 MB",
+      "latest_runtime": "1939 ms",
+      "solutions": {
+        "python3": {
+          "file": "longest-palindromic-substring.py",
+          "lang_name": "Python3",
+          "submission_id": 1997754509
+        }
+      },
+      "title": "Longest Palindromic Substring"
     },
     "longest-repeating-character-replacement": {
       "difficulty": "Medium",
@@ -484,6 +500,7 @@
     "integer-to-english-words:python": 1692724878,
     "largest-number:python3": 1942732721,
     "longest-common-prefix:python3": 1952567342,
+    "longest-palindromic-substring:python3": 1997754509,
     "longest-repeating-character-replacement:python3": 1955182340,
     "longest-substring-without-repeating-characters:python3": 1997219960,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
