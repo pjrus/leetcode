@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 30 | **Easy:** 8 | **Medium:** 19 | **Hard:** 3  
-**Last synced:** 2026-05-08 00:20 UTC
+**Total:** 31 | **Easy:** 8 | **Medium:** 20 | **Hard:** 3  
+**Last synced:** 2026-05-09 14:28 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 6 | [Zigzag Conversion](medium/0006-zigzag-conversion/README.md) | Medium | [Python3](medium/0006-zigzag-conversion/zigzag-conversion.py) | 11 ms | 19.4 MB | 2026-05-07 |
 | 7 | [Reverse Integer](medium/0007-reverse-integer/README.md) | Medium | [Python3](medium/0007-reverse-integer/reverse-integer.py) | 35 ms | 19.3 MB | 2026-05-07 |
 | 11 | [Container With Most Water](medium/0011-container-with-most-water/README.md) | Medium | [Python3](medium/0011-container-with-most-water/container-with-most-water.py) | 57 ms | 29.5 MB | 2026-03-04 |
+| 12 | [Integer to Roman](medium/0012-integer-to-roman/README.md) | Medium | [Python3](medium/0012-integer-to-roman/integer-to-roman.py) | 11 ms | 19.5 MB | 2026-05-09 |
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
 | 15 | [3Sum](medium/0015-3sum/README.md) | Medium | [Python3](medium/0015-3sum/3sum.py) | 662 ms | 24.3 MB | 2026-03-03 |
 | 16 | [3Sum Closest](medium/0016-3sum-closest/README.md) | Medium | [Python3](medium/0016-3sum-closest/3sum-closest.py) | 390 ms | 19.2 MB | 2026-05-05 |
