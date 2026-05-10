@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 32 | **Easy:** 8 | **Medium:** 21 | **Hard:** 3  
-**Last synced:** 2026-05-10 09:00 UTC
+**Total:** 33 | **Easy:** 9 | **Medium:** 21 | **Hard:** 3  
+**Last synced:** 2026-05-10 09:03 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,4 +38,5 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 974 | [Subarray Sums Divisible by K](medium/0974-subarray-sums-divisible-by-k/README.md) | Medium | [Python3](medium/0974-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.py) | 31 ms | 23.4 MB | 2026-03-14 |
 | 1235 | [Maximum Profit in Job Scheduling](hard/1235-maximum-profit-in-job-scheduling/README.md) | Hard | [Python](hard/1235-maximum-profit-in-job-scheduling/maximum-profit-in-job-scheduling.py) | 151 ms | 25.9 MB | 2025-07-10 |
 | 1268 | [Search Suggestions System](medium/1268-search-suggestions-system/README.md) | Medium | [Python3](medium/1268-search-suggestions-system/search-suggestions-system.py) | 200 ms | 20.6 MB | 2025-07-10 |
+| 1929 | [Concatenation of Array](easy/1929-concatenation-of-array/README.md) | Easy | [Python3](easy/1929-concatenation-of-array/concatenation-of-array.py) | 0 ms | 19.2 MB | 2026-05-10 |
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](easy/2357-make-array-zero-by-subtracting-equal-amounts/README.md) | Easy | [Python](easy/2357-make-array-zero-by-subtracting-equal-amounts/make-array-zero-by-subtracting-equal-amounts.py) | 0 ms | 12.4 MB | 2025-07-10 |

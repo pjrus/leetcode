@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-10 09:00 UTC",
+  "last_synced": "2026-05-10 09:03 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -64,6 +64,22 @@
         }
       },
       "title": "Best Time to Buy and Sell Stock"
+    },
+    "concatenation-of-array": {
+      "difficulty": "Easy",
+      "dir": "easy/1929-concatenation-of-array",
+      "id": "1929",
+      "latest_date": "2026-05-10",
+      "latest_memory": "19.2 MB",
+      "latest_runtime": "0 ms",
+      "solutions": {
+        "python3": {
+          "file": "concatenation-of-array.py",
+          "lang_name": "Python3",
+          "submission_id": 1999605573
+        }
+      },
+      "title": "Concatenation of Array"
     },
     "container-with-most-water": {
       "difficulty": "Medium",
@@ -524,6 +540,7 @@
     "3sum:python3": 1936961756,
     "add-two-numbers:python3": 1995896079,
     "best-time-to-buy-and-sell-stock:python3": 1929772018,
+    "concatenation-of-array:python3": 1999605573,
     "container-with-most-water:python3": 1937362511,
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
