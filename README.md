@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 31 | **Easy:** 8 | **Medium:** 20 | **Hard:** 3  
-**Last synced:** 2026-05-09 14:28 UTC
+**Total:** 32 | **Easy:** 8 | **Medium:** 21 | **Hard:** 3  
+**Last synced:** 2026-05-10 09:00 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 125 | [Valid Palindrome](easy/0125-valid-palindrome/README.md) | Easy | [Python3](easy/0125-valid-palindrome/valid-palindrome.py) | 3 ms | 19.8 MB | 2026-03-14 |
 | 179 | [Largest Number](medium/0179-largest-number/README.md) | Medium | [Python3](medium/0179-largest-number/largest-number.py) | 0 ms | 19.3 MB | 2026-03-09 |
 | 217 | [Contains Duplicate](easy/0217-contains-duplicate/README.md) | Easy | [Python3](easy/0217-contains-duplicate/contains-duplicate.py) | 14 ms | 32.3 MB | 2026-02-18 |
+| 229 | [Majority Element II](medium/0229-majority-element-ii/README.md) | Medium | [Python3](medium/0229-majority-element-ii/majority-element-ii.py) | 16 ms | 21.9 MB | 2026-05-10 |
 | 242 | [Valid Anagram](easy/0242-valid-anagram/README.md) | Easy | [Python3](easy/0242-valid-anagram/valid-anagram.py) | 15 ms | 19.4 MB | 2026-03-14 |
 | 273 | [Integer to English Words](hard/0273-integer-to-english-words/README.md) | Hard | [Python](hard/0273-integer-to-english-words/integer-to-english-words.py) | 0 ms | 12.5 MB | 2025-07-10 |
 | 424 | [Longest Repeating Character Replacement](medium/0424-longest-repeating-character-replacement/README.md) | Medium | [Python3](medium/0424-longest-repeating-character-replacement/longest-repeating-character-replacement.py) | 199 ms | 19.6 MB | 2026-03-22 |

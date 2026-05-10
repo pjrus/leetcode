@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-09 14:28 UTC",
+  "last_synced": "2026-05-10 09:00 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -256,6 +256,22 @@
         }
       },
       "title": "Longest Substring Without Repeating Characters"
+    },
+    "majority-element-ii": {
+      "difficulty": "Medium",
+      "dir": "medium/0229-majority-element-ii",
+      "id": "229",
+      "latest_date": "2026-05-10",
+      "latest_memory": "21.9 MB",
+      "latest_runtime": "16 ms",
+      "solutions": {
+        "python3": {
+          "file": "majority-element-ii.py",
+          "lang_name": "Python3",
+          "submission_id": 1999603897
+        }
+      },
+      "title": "Majority Element II"
     },
     "make-array-zero-by-subtracting-equal-amounts": {
       "difficulty": "Easy",
@@ -520,6 +536,7 @@
     "longest-palindromic-substring:python3": 1997754509,
     "longest-repeating-character-replacement:python3": 1955182340,
     "longest-substring-without-repeating-characters:python3": 1997219960,
+    "majority-element-ii:python3": 1999603897,
     "make-array-zero-by-subtracting-equal-amounts:python": 1692735867,
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,
