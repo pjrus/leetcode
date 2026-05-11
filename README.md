@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 34 | **Easy:** 10 | **Medium:** 21 | **Hard:** 3  
-**Last synced:** 2026-05-10 09:10 UTC
+**Total:** 35 | **Easy:** 10 | **Medium:** 22 | **Hard:** 3  
+**Last synced:** 2026-05-11 03:30 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
 | 15 | [3Sum](medium/0015-3sum/README.md) | Medium | [Python3](medium/0015-3sum/3sum.py) | 662 ms | 24.3 MB | 2026-03-03 |
 | 16 | [3Sum Closest](medium/0016-3sum-closest/README.md) | Medium | [Python3](medium/0016-3sum-closest/3sum-closest.py) | 390 ms | 19.2 MB | 2026-05-05 |
+| 17 | [Letter Combinations of a Phone Number](medium/0017-letter-combinations-of-a-phone-number/README.md) | Medium | [Python3](medium/0017-letter-combinations-of-a-phone-number/letter-combinations-of-a-phone-number.py) | 0 ms | 19.5 MB | 2026-05-11 |
 | 20 | [Valid Parentheses](easy/0020-valid-parentheses/README.md) | Easy | [Python3](easy/0020-valid-parentheses/valid-parentheses.py) | 0 ms | 19.3 MB | 2026-03-14 |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
 | 36 | [Valid Sudoku](medium/0036-valid-sudoku/README.md) | Medium | [Python3](medium/0036-valid-sudoku/valid-sudoku.py) | 11 ms | 19.5 MB | 2026-04-18 |

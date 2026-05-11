@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-10 09:10 UTC",
+  "last_synced": "2026-05-11 03:30 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -208,6 +208,22 @@
         }
       },
       "title": "Largest Number"
+    },
+    "letter-combinations-of-a-phone-number": {
+      "difficulty": "Medium",
+      "dir": "medium/0017-letter-combinations-of-a-phone-number",
+      "id": "17",
+      "latest_date": "2026-05-11",
+      "latest_memory": "19.5 MB",
+      "latest_runtime": "0 ms",
+      "solutions": {
+        "python3": {
+          "file": "letter-combinations-of-a-phone-number.py",
+          "lang_name": "Python3",
+          "submission_id": 2000145698
+        }
+      },
+      "title": "Letter Combinations of a Phone Number"
     },
     "longest-common-prefix": {
       "difficulty": "Easy",
@@ -565,6 +581,7 @@
     "integer-to-english-words:python": 1692724878,
     "integer-to-roman:python3": 1998874007,
     "largest-number:python3": 1942732721,
+    "letter-combinations-of-a-phone-number:python3": 2000145698,
     "longest-common-prefix:python3": 1952567342,
     "longest-palindromic-substring:python3": 1997754509,
     "longest-repeating-character-replacement:python3": 1955182340,
