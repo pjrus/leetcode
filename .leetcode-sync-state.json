@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-11 03:30 UTC",
+  "last_synced": "2026-05-12 12:13 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -369,6 +369,22 @@
       },
       "title": "Merge Intervals"
     },
+    "palindrome-number": {
+      "difficulty": "Easy",
+      "dir": "easy/0009-palindrome-number",
+      "id": "9",
+      "latest_date": "2026-05-12",
+      "latest_memory": "19.2 MB",
+      "latest_runtime": "3 ms",
+      "solutions": {
+        "python3": {
+          "file": "palindrome-number.py",
+          "lang_name": "Python3",
+          "submission_id": 2001317565
+        }
+      },
+      "title": "Palindrome Number"
+    },
     "reverse-integer": {
       "difficulty": "Medium",
       "dir": "medium/0007-reverse-integer",
@@ -591,6 +607,7 @@
     "maximum-profit-in-job-scheduling:python": 1692602336,
     "maximum-subarray:python": 1922927857,
     "merge-intervals:python3": 1941271080,
+    "palindrome-number:python3": 2001317565,
     "reverse-integer:python3": 1997250251,
     "rotate-image:python3": 1997146684,
     "search-suggestions-system:python3": 1692581269,

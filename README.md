@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 35 | **Easy:** 10 | **Medium:** 22 | **Hard:** 3  
-**Last synced:** 2026-05-11 03:30 UTC
+**Total:** 36 | **Easy:** 11 | **Medium:** 22 | **Hard:** 3  
+**Last synced:** 2026-05-12 12:13 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 5 | [Longest Palindromic Substring](medium/0005-longest-palindromic-substring/README.md) | Medium | [Python3](medium/0005-longest-palindromic-substring/longest-palindromic-substring.py) | 1939 ms | 27 MB | 2026-05-08 |
 | 6 | [Zigzag Conversion](medium/0006-zigzag-conversion/README.md) | Medium | [Python3](medium/0006-zigzag-conversion/zigzag-conversion.py) | 11 ms | 19.4 MB | 2026-05-07 |
 | 7 | [Reverse Integer](medium/0007-reverse-integer/README.md) | Medium | [Python3](medium/0007-reverse-integer/reverse-integer.py) | 35 ms | 19.3 MB | 2026-05-07 |
+| 9 | [Palindrome Number](easy/0009-palindrome-number/README.md) | Easy | [Python3](easy/0009-palindrome-number/palindrome-number.py) | 3 ms | 19.2 MB | 2026-05-12 |
 | 11 | [Container With Most Water](medium/0011-container-with-most-water/README.md) | Medium | [Python3](medium/0011-container-with-most-water/container-with-most-water.py) | 57 ms | 29.5 MB | 2026-03-04 |
 | 12 | [Integer to Roman](medium/0012-integer-to-roman/README.md) | Medium | [Python3](medium/0012-integer-to-roman/integer-to-roman.py) | 11 ms | 19.5 MB | 2026-05-09 |
 | 14 | [Longest Common Prefix](easy/0014-longest-common-prefix/README.md) | Easy | [Python3](easy/0014-longest-common-prefix/longest-common-prefix.py) | 0 ms | 19.4 MB | 2026-03-19 |
