@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-12 12:13 UTC",
+  "last_synced": "2026-05-12 12:21 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -401,6 +401,22 @@
       },
       "title": "Reverse Integer"
     },
+    "roman-to-integer": {
+      "difficulty": "Easy",
+      "dir": "easy/0013-roman-to-integer",
+      "id": "13",
+      "latest_date": "2026-05-12",
+      "latest_memory": "19.2 MB",
+      "latest_runtime": "8 ms",
+      "solutions": {
+        "python3": {
+          "file": "roman-to-integer.py",
+          "lang_name": "Python3",
+          "submission_id": 2001322087
+        }
+      },
+      "title": "Roman to Integer"
+    },
     "rotate-image": {
       "difficulty": "Medium",
       "dir": "medium/0048-rotate-image",
@@ -609,6 +625,7 @@
     "merge-intervals:python3": 1941271080,
     "palindrome-number:python3": 2001317565,
     "reverse-integer:python3": 1997250251,
+    "roman-to-integer:python3": 2001322087,
     "rotate-image:python3": 1997146684,
     "search-suggestions-system:python3": 1692581269,
     "shuffle-the-array:python3": 1999609506,
