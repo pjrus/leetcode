@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-24 06:33 UTC",
+  "last_synced": "2026-05-24 10:12 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -128,6 +128,22 @@
         }
       },
       "title": "Daily Temperatures"
+    },
+    "decode-ways": {
+      "difficulty": "Medium",
+      "dir": "medium/0091-decode-ways",
+      "id": "91",
+      "latest_date": "2026-05-24",
+      "latest_memory": "19.3 MB",
+      "latest_runtime": "0 ms",
+      "solutions": {
+        "python3": {
+          "file": "decode-ways.py",
+          "lang_name": "Python3",
+          "submission_id": 2011620740
+        }
+      },
+      "title": "Decode Ways"
     },
     "generate-parentheses": {
       "difficulty": "Medium",
@@ -672,6 +688,7 @@
     "container-with-most-water:python3": 1937362511,
     "contains-duplicate:python3": 1922937547,
     "daily-temperatures:python": 1696423076,
+    "decode-ways:python3": 2011620740,
     "generate-parentheses:python": 1696399777,
     "group-anagrams:python3": 1955185594,
     "integer-to-english-words:python": 1692724878,
