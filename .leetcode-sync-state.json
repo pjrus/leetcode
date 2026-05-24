@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-12 12:21 UTC",
+  "last_synced": "2026-05-24 01:56 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -465,6 +465,22 @@
       },
       "title": "Shuffle the Array"
     },
+    "spiral-matrix": {
+      "difficulty": "Medium",
+      "dir": "medium/0054-spiral-matrix",
+      "id": "54",
+      "latest_date": "2026-05-24",
+      "latest_memory": "19.2 MB",
+      "latest_runtime": "0 ms",
+      "solutions": {
+        "python3": {
+          "file": "spiral-matrix.py",
+          "lang_name": "Python3",
+          "submission_id": 2011236199
+        }
+      },
+      "title": "Spiral Matrix"
+    },
     "subarray-sums-divisible-by-k": {
       "difficulty": "Medium",
       "dir": "medium/0974-subarray-sums-divisible-by-k",
@@ -629,6 +645,7 @@
     "rotate-image:python3": 1997146684,
     "search-suggestions-system:python3": 1692581269,
     "shuffle-the-array:python3": 1999609506,
+    "spiral-matrix:python3": 2011236199,
     "subarray-sums-divisible-by-k:python3": 1947474969,
     "trapping-rain-water:python": 1692776986,
     "trapping-rain-water:python3": 1930906078,
