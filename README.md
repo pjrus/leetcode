@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 38 | **Easy:** 12 | **Medium:** 23 | **Hard:** 3  
-**Last synced:** 2026-05-24 01:56 UTC
+**Total:** 39 | **Easy:** 12 | **Medium:** 24 | **Hard:** 3  
+**Last synced:** 2026-05-24 02:41 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 53 | [Maximum Subarray](medium/0053-maximum-subarray/README.md) | Medium | [Python](medium/0053-maximum-subarray/maximum-subarray.py) | 95 ms | 21.4 MB | 2026-02-18 |
 | 54 | [Spiral Matrix](medium/0054-spiral-matrix/README.md) | Medium | [Python3](medium/0054-spiral-matrix/spiral-matrix.py) | 0 ms | 19.2 MB | 2026-05-24 |
 | 56 | [Merge Intervals](medium/0056-merge-intervals/README.md) | Medium | [Python3](medium/0056-merge-intervals/merge-intervals.py) | 7 ms | 23.9 MB | 2026-03-08 |
+| 71 | [Simplify Path](medium/0071-simplify-path/README.md) | Medium | [Python3](medium/0071-simplify-path/simplify-path.py) | 4 ms | 19.3 MB | 2026-05-24 |
 | 121 | [Best Time to Buy and Sell Stock](easy/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | [Python3](easy/0121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) | 47 ms | 28.6 MB | 2026-02-24 |
 | 125 | [Valid Palindrome](easy/0125-valid-palindrome/README.md) | Easy | [Python3](easy/0125-valid-palindrome/valid-palindrome.py) | 3 ms | 19.8 MB | 2026-03-14 |
 | 179 | [Largest Number](medium/0179-largest-number/README.md) | Medium | [Python3](medium/0179-largest-number/largest-number.py) | 0 ms | 19.3 MB | 2026-03-09 |
