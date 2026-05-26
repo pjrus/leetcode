@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 42 | **Easy:** 12 | **Medium:** 27 | **Hard:** 3  
-**Last synced:** 2026-05-24 10:12 UTC
+**Total:** 43 | **Easy:** 12 | **Medium:** 28 | **Hard:** 3  
+**Last synced:** 2026-05-26 04:06 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 49 | [Group Anagrams](medium/0049-group-anagrams/README.md) | Medium | [Python3](medium/0049-group-anagrams/group-anagrams.py) | 14 ms | 23.9 MB | 2026-03-22 |
 | 53 | [Maximum Subarray](medium/0053-maximum-subarray/README.md) | Medium | [Python](medium/0053-maximum-subarray/maximum-subarray.py) | 95 ms | 21.4 MB | 2026-02-18 |
 | 54 | [Spiral Matrix](medium/0054-spiral-matrix/README.md) | Medium | [Python3](medium/0054-spiral-matrix/spiral-matrix.py) | 0 ms | 19.2 MB | 2026-05-24 |
+| 55 | [Jump Game](medium/0055-jump-game/README.md) | Medium | [Python3](medium/0055-jump-game/jump-game.py) | 23 ms | 20.6 MB | 2026-05-26 |
 | 56 | [Merge Intervals](medium/0056-merge-intervals/README.md) | Medium | [Python3](medium/0056-merge-intervals/merge-intervals.py) | 7 ms | 23.9 MB | 2026-03-08 |
 | 71 | [Simplify Path](medium/0071-simplify-path/README.md) | Medium | [Python3](medium/0071-simplify-path/simplify-path.py) | 4 ms | 19.3 MB | 2026-05-24 |
 | 74 | [Search a 2D Matrix](medium/0074-search-a-2d-matrix/README.md) | Medium | [Python3](medium/0074-search-a-2d-matrix/search-a-2d-matrix.py) | 0 ms | 19.5 MB | 2026-05-24 |
