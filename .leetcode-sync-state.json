@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-05-26 04:06 UTC",
+  "last_synced": "2026-06-09 05:36 UTC",
   "problems": {
     "3sum": {
       "difficulty": "Medium",
@@ -417,6 +417,22 @@
       },
       "title": "Palindrome Number"
     },
+    "remove-duplicates-from-sorted-array": {
+      "difficulty": "Easy",
+      "dir": "easy/0026-remove-duplicates-from-sorted-array",
+      "id": "26",
+      "latest_date": "2026-06-09",
+      "latest_memory": "20.7 MB",
+      "latest_runtime": "3 ms",
+      "solutions": {
+        "python3": {
+          "file": "remove-duplicates-from-sorted-array.py",
+          "lang_name": "Python3",
+          "submission_id": 2027085587
+        }
+      },
+      "title": "Remove Duplicates from Sorted Array"
+    },
     "reverse-integer": {
       "difficulty": "Medium",
       "dir": "medium/0007-reverse-integer",
@@ -722,6 +738,7 @@
     "maximum-subarray:python": 1922927857,
     "merge-intervals:python3": 1941271080,
     "palindrome-number:python3": 2001317565,
+    "remove-duplicates-from-sorted-array:python3": 2027085587,
     "reverse-integer:python3": 1997250251,
     "roman-to-integer:python3": 2001322087,
     "rotate-image:python3": 1997146684,

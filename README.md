@@ -2,8 +2,8 @@
 
 Private archive synced automatically by `leetcode_sync.py`.
 
-**Total:** 43 | **Easy:** 12 | **Medium:** 28 | **Hard:** 3  
-**Last synced:** 2026-05-26 04:06 UTC
+**Total:** 44 | **Easy:** 13 | **Medium:** 28 | **Hard:** 3  
+**Last synced:** 2026-06-09 05:36 UTC
 
 | # | Problem | Difficulty | Solution | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ Private archive synced automatically by `leetcode_sync.py`.
 | 17 | [Letter Combinations of a Phone Number](medium/0017-letter-combinations-of-a-phone-number/README.md) | Medium | [Python3](medium/0017-letter-combinations-of-a-phone-number/letter-combinations-of-a-phone-number.py) | 0 ms | 19.5 MB | 2026-05-11 |
 | 20 | [Valid Parentheses](easy/0020-valid-parentheses/README.md) | Easy | [Python3](easy/0020-valid-parentheses/valid-parentheses.py) | 0 ms | 19.3 MB | 2026-03-14 |
 | 22 | [Generate Parentheses](medium/0022-generate-parentheses/README.md) | Medium | [Python](medium/0022-generate-parentheses/generate-parentheses.py) | 4 ms | 12.7 MB | 2025-07-13 |
+| 26 | [Remove Duplicates from Sorted Array](easy/0026-remove-duplicates-from-sorted-array/README.md) | Easy | [Python3](easy/0026-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) | 3 ms | 20.7 MB | 2026-06-09 |
 | 36 | [Valid Sudoku](medium/0036-valid-sudoku/README.md) | Medium | [Python3](medium/0036-valid-sudoku/valid-sudoku.py) | 11 ms | 19.5 MB | 2026-04-18 |
 | 42 | [Trapping Rain Water](hard/0042-trapping-rain-water/README.md) | Hard | [Python](hard/0042-trapping-rain-water/trapping-rain-water.py), [Python3](hard/0042-trapping-rain-water/trapping-rain-water.py) | 3 ms | 21.1 MB | 2026-02-25 |
 | 48 | [Rotate Image](medium/0048-rotate-image/README.md) | Medium | [Python3](medium/0048-rotate-image/rotate-image.py) | 0 ms | 19.2 MB | 2026-05-07 |
